@@ -24,32 +24,32 @@ window.FUNNEL_CONFIG = {
 
   // Checkout do produto principal.
   checkout: {
-    checkoutUrl: '' // preencher com o checkout Cakto quando criado
+    checkoutUrl: 'https://pay.cakto.com.br/8uzo6by_1538630'
   },
 
   // Referência: os order bumps são cadastrados DENTRO do checkout Cakto.
   orderBumps: [
-    { id: 'OB1', name: 'Pack Moldes/Croquis Prontos', price: 27.00, checkoutUrl: '' },
-    { id: 'OB2', name: 'Planilha de Precificação & Ficha Técnica', price: 37.00, checkoutUrl: '' },
-    { id: 'OB3', name: 'Guia de Criação de Marca Própria', price: 47.00, checkoutUrl: '' }
+    { id: 'OB1', name: 'Pack de Croquis e Moldes Base', price: 27.00, checkoutUrl: 'https://pay.cakto.com.br/344do3c_1538646' },
+    { id: 'OB2', name: 'Kit Ficha Técnica Industrial e Precificação', price: 37.00, checkoutUrl: 'https://pay.cakto.com.br/3b3scnj_1538650' },
+    { id: 'OB3', name: 'Guia da Primeira Marca Própria', price: 47.00, checkoutUrl: 'https://pay.cakto.com.br/3daadg2_1538653' }
   ],
 
   // acceptUrl: link de aceite 1-clique da Cakto.
   // acceptHtml: alternativa, com o código oficial da Cakto. Substitui o botão da página.
   upsell: {
-    name: 'Acesso Vitalício + Comunidade/Atualizações',
+    name: 'Coleção Lucrativa e Portfólio Profissional',
     price: 67.00,
     offerId: '',
-    checkoutUrl: '',
+    checkoutUrl: 'https://pay.cakto.com.br/3e2x36s_1538656',
     acceptUrl: '',
     acceptHtml: '',
     declineUrl: 'downsell.html'
   },
   downsell: {
-    name: 'Acesso Estendido Essencial',
+    name: 'Guia Essencial de Portfólio de Moda',
     price: 37.00,
     offerId: '',
-    checkoutUrl: '',
+    checkoutUrl: 'https://pay.cakto.com.br/32ncb3t',
     acceptUrl: '',
     acceptHtml: '',
     declineUrl: 'obrigado.html'
@@ -58,7 +58,7 @@ window.FUNNEL_CONFIG = {
   thankYou: { url: 'obrigado.html' },
 
   tracking: {
-    pixelId: '',   // Meta Pixel ID (só números). Vazio = nenhuma requisição externa
+    pixelId: '1799163021141093',   // Meta Pixel ID (só números). Vazio = nenhuma requisição externa
     debug: false,  // ou use ?debug=1 na URL
 
     // Parâmetros lidos na URL de retorno da Cakto, em ordem de prioridade.
