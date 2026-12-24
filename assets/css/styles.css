@@ -712,11 +712,16 @@ a { color: inherit; }
   pointer-events: none;
 }
 
-/* Player 9:16: altura responsiva equilibrada na dobra */
+/* Player 9:16: generoso e impactante no mobile (92-96%) e desktop (420-460px), no fluxo normal */
+.vsl-stage { width: 100%; overflow-x: clip; }
+.vsl-frame-3d {
+  width: 100%;
+  max-width: 374px;
+  box-sizing: border-box;
+}
 .vsl {
-  --h: min(47vh, 410px);
   position: relative;
-  width: min(calc(100vw - 4.25rem), calc(var(--h) * 9 / 16));
+  width: 100%;
   aspect-ratio: 9 / 16;
   margin-inline: auto;
   background: var(--ink);
@@ -725,10 +730,20 @@ a { color: inherit; }
   box-shadow: 0 0 0 1px rgba(24, 23, 22, .9);
   container-type: inline-size;
 }
-@supports (height: 1svh) { .vsl { --h: min(46svh, 405px); } }
-@media (min-width: 800px) { .vsl { --h: min(52vh, 485px); } }
-.vsl-post { --h: min(56vh, 480px); }
-@media (min-width: 800px) { .vsl.vsl-post { --h: min(54vh, 470px); } }
+@media (max-width: 640px) {
+  .vsl-top .wrap { width: min(100% - 1rem, 1120px); }
+  .narrow .vsl-stage { width: calc(100% + 1.5rem); margin-inline: -0.75rem; }
+  .vsl-frame-3d { max-width: 374px; padding: 5px; }
+  .vsl-frame-3d::after { inset: -4px; }
+}
+@media (min-width: 641px) and (max-width: 799px) {
+  .vsl-frame-3d { max-width: 410px; }
+}
+@media (min-width: 800px) {
+  .vsl-frame-3d { max-width: 454px; padding: 7px; }
+  .vsl-aura { width: min(88vw, 560px); }
+  .vsl-pedestal { width: min(78%, 360px); }
+}
 
 .vsl video, .vsl iframe {
   position: absolute;
