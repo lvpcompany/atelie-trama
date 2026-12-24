@@ -18,15 +18,23 @@
   <script src="assets/js/cakto-config.js" defer></script>
   <script src="assets/js/tracking.js" defer></script>
   <script src="assets/js/funnel.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
 </head>
 <body class="post" data-page="downsell">
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <p class="notice">⏳ <strong>ÚLTIMA OPORTUNIDADE</strong> — esta condição não será mostrada novamente.</p>
   <header class="topbar">
-    <div class="wrap"><span class="brand"><img src="assets/img/monograma-at.webp" width="512" height="512" alt=""><span data-text="brand.name">Ateliê Trama</span></span></div>
+    <div class="wrap topbar-inner"><span class="brand"><img src="assets/img/monograma-at.webp" width="512" height="512" alt=""><span data-text="brand.name">Ateliê Trama</span></span><span class="topbar-tag">Última Condição Especial</span></div>
   </header>
   <main id="conteudo">
-<div class="section"><div class="narrow center">
+<div class="section"><div class="atelier-bg" aria-hidden="true">
+    <svg viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice">
+      <path class="stitch-path" d="M-40 160 C 260 90, 420 260, 740 180 S 1180 80, 1480 190"/>
+      <path class="stitch-path terra" d="M-40 660 C 300 720, 560 560, 880 650 S 1220 740, 1480 610"/>
+      <circle class="croquis-arc" cx="180" cy="420" r="190"/>
+      <circle class="croquis-arc" cx="1270" cy="390" r="210"/>
+    </svg>
+  </div><div class="narrow center">
   <h1>Antes de seguir: que tal ampliar o seu acesso por mais 2 anos, por apenas <span data-price="downsell.price">R$&nbsp;37,00</span>?</h1>
   <p class="lead">Se o acesso vitalício não é o que você procura agora, esta é uma versão essencial para você ter mais tempo de estudo, sem pressa.</p>
   <div class="timeline" role="img" aria-label="1 ano incluído mais 2 anos, total de 3 anos de acesso">
@@ -44,7 +52,7 @@
         no lugar do botão abaixo, ou preencha downsell.acceptHtml / downsell.acceptUrl em assets/js/cakto-config.js.
         Não há offer-id nem script externo enquanto a oferta não existir.
       -->
-      <div class="cta" data-cakto-slot="downsell"><a class="btn btn-block" data-checkout="downsell-accept" href="obrigado.html">SIM, QUERO AMPLIAR MEU ACESSO POR <span data-price="downsell.price">R$&nbsp;37,00</span></a></div>
+      <div class="cta" data-cakto-slot="downsell"><a class="btn btn-block" data-checkout="downsell-accept" href="obrigado.html"><span>SIM, QUERO AMPLIAR MEU ACESSO POR <span data-price="downsell.price">R$&nbsp;37,00</span></span><span class="btn-arrow" aria-hidden="true">→</span></a></div>
   </div>
   <a class="decline" href="obrigado.html" data-checkout="downsell-decline">Não, obrigado. Quero seguir para o meu acesso.</a>
   <p class="cta-note">Garantia incondicional de 7 dias · Suporte: <a href="mailto:info.lvpcompany.markdig@gmail.com">info.lvpcompany.markdig@gmail.com</a></p>
